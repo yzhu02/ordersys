@@ -1,0 +1,1 @@
+GRANT UPDATE ON purchase_order_detail TO supplier

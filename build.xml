@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+
+<project name="ordersys" basedir="." default="war">
+
+	<property name="SRC_DIR" value="src" />
+	<property name="CLASSES_DIR" value="classes" />
+	<property name="WAR_FILE" value="${ant.project.name}.war" />
+	<property name="TOMCAT_HOME" value="D:\apache-tomcat-5.5.17" />
+	
+	<target name="clean" description="delete ${WAR_FILE}">
+		<delete file="${WAR_FILE}" />
+	</target>
+	
+	<target name="compile" description="compile...">
+		<mkdir dir="${CLASSES_DIR}" />
+		<javac srcdir="${SRC_DIR}" destdir="${CLASSES_DIR}"
+			classpath="${basedir}/servlet-api.jar;${basedir}/jsp-api.jar;${basedir}/commons-logging-api.jar" />
+	</target>
+	
+	<target name="war" depends="compile" description="war...">
+		<war destfile="${WAR_FILE}" webxml="WEB-INF/web.xml">
+			<classes dir="${CLASSES_DIR}" />
+			<lib dir="WEB-INF/lib" />
+			<fileset dir="." includes="*.jsp, *.html, *.css, *.js" />
+			<zipfileset dir="en" includes="*.jsp, *.html, *.css, *.js" prefix="en" />
+			<zipfileset dir="images" includes="*.gif,*.jpg" prefix="images" />
+		</war>
+	</target>
+	
+	<target name="deploy" depends="war" description="deploy..">
+		<delete dir="${TOMCAT_HOME}/webapps/${ant.project.name}" />
+		<delete file="${TOMCAT_HOME}/webapps/${ant.project.name}.war" />
+		<delete dir="${TOMCAT_HOME}/work/Catalina/localhost/${ant.project.name}" />
+		<copy file="${ant.project.name}.war" todir="${TOMCAT_HOME}/webapps" />
+	</target>
+
+</project>

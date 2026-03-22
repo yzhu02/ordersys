@@ -1,0 +1,16 @@
+<?xml?>
+<workspace>
+	<settings>
+		<label>ordersys</label>
+	</settings>
+	<users>
+		<user>
+			<path>ordersys.jcu</path>
+		</user>
+	</users>
+	<projects>
+		<project>
+			<path>ordersys.jcp</path>
+		</project>
+	</projects>
+</workspace>

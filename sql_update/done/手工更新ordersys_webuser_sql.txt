@@ -1,0 +1,8 @@
+删除ordersys_suppuser用户
+删除ordersys_webuser用户
+删除supplier角色
+删除customer角色
+删除ordersys_suppuser登录帐户
+删除ordersys_webuser登录帐户
+执行create_webloginuser.sql
+修改server.xml

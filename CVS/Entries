@@ -1,0 +1,64 @@
+/.classpath/1.2/Mon Nov 13 04:41:48 2006//
+D/.metadata////
+/.project/1.1/Sun Jul 16 13:00:59 2006//
+/Thumbs.db/1.1/Wed Sep 13 14:43:13 2006//
+D/WEB-INF////
+/build.xml/1.1/Sun Aug 13 11:18:58 2006//
+/calendar.js/1.1/Mon Jun  9 06:29:36 2003//
+D/classes////
+/clock.js/1.1/Sat May 14 16:30:58 2005//
+/commons-logging-api.jar/1.1/Mon May 17 12:08:04 2004/-kb/
+/cust_login.html/1.1/Mon Jun 27 17:35:34 2005//
+/cust_main.jsp/1.1/Sun Aug 13 16:59:48 2006//
+/delivery_records_req.html/1.1/Tue Sep 12 14:58:13 2006//
+/delivery_records_result.jsp/1.1/Mon Jun 27 17:38:50 2005//
+D/en////
+/en_pullin_his_req.html/1.1/Sun Aug 13 12:29:07 2006//
+/en_pullin_his_result.jsp/1.1/Sun Aug 13 12:29:30 2006//
+/en_supp_confirm_upo.jsp/1.2/Tue Nov 21 16:39:44 2006//
+/en_supp_confirm_upo_detail.jsp/1.2/Tue Nov 21 16:54:12 2006//
+/en_supp_login.html/1.1/Sun Aug 13 12:29:59 2006//
+/en_supp_main.jsp/1.1/Sun Aug 13 12:30:20 2006//
+/en_unfinished_purchase_orders.jsp/1.1/Wed Sep 13 16:54:36 2006//
+/exception.html/1.1/Sat May 14 15:37:32 2005//
+/global.css/1.1/Sat May 14 10:10:44 2005//
+D/images////
+/introduction.html/1.1/Sun May 15 07:59:43 2005//
+/invalid_user_pwd.jsp/1.1/Tue Nov 21 15:29:26 2006//
+/jsp-api.jar/1.1/Mon May 17 12:08:04 2004/-kb/
+/login_error.html/1.1/Sat May 14 15:38:13 2005//
+/miss_input_product.html/1.1/Fri May 20 13:10:36 2005//
+/op_result.jsp/1.1/Sun Nov 19 09:41:56 2006//
+/op_supp_apply_change.jsp/1.3/Tue Nov 21 15:18:12 2006//
+/open_payment_req.html/1.1/Tue Sep 12 14:55:03 2006//
+/open_payment_result.jsp/1.1/Sat Oct 14 12:03:11 2006//
+/ordersys.jcd/1.1/Wed Dec 14 17:08:09 2005//
+/ordersys.jcp/1.1/Wed Dec 14 17:07:54 2005//
+/ordersys.jcu/1.1/Wed Dec 14 17:07:50 2005//
+/ordersys.jcw/1.1/Wed Dec 14 17:07:51 2005//
+/ordersys.war/1.3/Tue Nov 21 16:54:48 2006/-kb/
+/ordersys2.jcd/1.1/Wed Aug 24 14:18:16 2005//
+/ordersys2.jcu/1.1/Mon Aug 22 18:07:56 2005//
+/ordersys2.jcw/1.1/Mon Aug 22 18:07:56 2005//
+/pullin_consumption_req.html/1.1/Fri May 20 13:55:06 2005//
+/pullin_consumption_result.jsp/1.1/Fri May 20 15:30:56 2005//
+/pullin_his_req.html/1.1/Wed Jun  8 16:07:01 2005//
+/pullin_his_result.jsp/1.1/Sat Jun  4 07:31:15 2005//
+/server.xml/1.1/Tue May  3 04:37:32 2005//
+/servlet-api.jar/1.1/Mon May 17 12:08:04 2004/-kb/
+/so_ready_date_result.jsp/1.1/Sat Sep 10 06:10:24 2005//
+D/sql////
+D/sql_update////
+D/src////
+/src_ordersys.txt/1.1/Wed Sep 28 14:50:52 2005//
+/stocking_components_result.jsp/1.1/Sat Aug 27 05:52:33 2005//
+/supp_bom.jsp/1.1/Sat Jun  4 07:13:59 2005//
+/supp_confirm_upo.jsp/1.3/Tue Nov 21 16:01:44 2006//
+/supp_confirm_upo_detail.jsp/1.3/Tue Nov 21 16:46:04 2006//
+/supp_fulfillments.jsp/1.1/Thu Sep  7 16:24:21 2006//
+/supp_login.html/1.1/Thu Sep  7 15:41:11 2006//
+/supp_main.jsp/1.1/Thu Sep 14 15:25:48 2006//
+/supp_upo_detail_apply_change.jsp/1.1/Sun Nov 12 08:09:36 2006//
+/unfinished_purchase_orders.jsp/1.1/Wed Sep 13 16:53:57 2006//
+/unlogin_error.html/1.1/Sat May 14 17:02:37 2005//
+/upgrade.bat/1.1/Sat Oct  7 13:33:54 2006//

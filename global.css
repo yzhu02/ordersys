@@ -1,0 +1,33 @@
+A {
+	FONT-SIZE: 9pt; COLOR: #333333; FONT-FAMILY: "宋体"; TEXT-DECORATION: none
+}
+A.tlink {
+	FONT-SIZE: 9pt; COLOR: #ff0000; FONT-FAMILY: "verdana", "宋体"; TEXT-DECORATION: none
+}
+A:hover {
+	FONT-SIZE: 9pt; COLOR: #ff0000; FONT-FAMILY: "宋体"; TEXT-DECORATION: underline
+}
+A.tlink:hover {
+	COLOR: #ff0000; TEXT-DECORATION: underline
+}
+UNKNOWN {
+	FONT-SIZE: 9pt; FONT-FAMILY: 宋体
+}
+TD {
+	FONT-SIZE: 9pt
+}
+.my_English_memo {
+	FONT-SIZE: 10pt; COLOR: #000000; LINE-HEIGHT: 25px; FONT-FAMILY: "arial"
+}
+.my_Chinese_memo {
+	FONT-SIZE: 9pt; COLOR: #ffffff; LINE-HEIGHT: 25px
+}
+.my_Chinese_News_memo {
+	FONT-SIZE: 12pt; COLOR: #000000; LINE-HEIGHT: 35px
+}
+.Small_Chinese_memo {
+	FONT-SIZE: 12px; COLOR: #000000; FONT-FAMILY: "Arial", "Helvetica", "sans-serif"; BACKGROUND-COLOR: #ffffff; TEXT-DECORATION: none
+}
+.Small_Chinese_Black {
+	FONT-SIZE: 12px; COLOR: #990000; FONT-FAMILY: "Arial", "Helvetica", "sans-serif"; BACKGROUND-COLOR: #d0d0df
+}

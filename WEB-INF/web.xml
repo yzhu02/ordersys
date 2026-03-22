@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+
+<!DOCTYPE web-app
+	PUBLIC "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+	"http://java.sun.com/dtd/web-app_2_3.dtd">
+
+<web-app>
+	<!-- listeners -->
+	<listener>
+		<listener-class>com.cmec.ordersys.listener.ServletContextListenerImpl</listener-class>
+	</listener>
+	<listener>
+		<listener-class>com.cmec.ordersys.listener.HttpSessionListenerImpl</listener-class>
+	</listener>
+
+	<!-- servlet define -->
+	<servlet>
+		<servlet-name>SuppLogin</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.SuppLoginServlet</servlet-class>
+<!--
+		<init-param>
+			<param-name>dbserver</param-name>
+			<param-value>localhost</param-value>
+		</init-param>
+		<init-param>
+			<param-name>username</param-name>
+			<param-value>ordersys_suppuser</param-value>
+		</init-param>
+		<init-param>
+			<param-name>password</param-name>
+			<param-value>ordersys_suppuser</param-value>
+		</init-param>
+-->
+	</servlet>
+	
+	<servlet>
+		<servlet-name>UnfinishedPurchaseOrders</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.UnfinishedPurchaseOrdersServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>UnfinishedPurchaseOrdersToExcel</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.UnfinishedPurchaseOrdersToExcelServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>SuppConfirmUPO</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.SuppConfirmUPOServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>UPODetailQry</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.UPODetailQryServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>UPODetailConfirm</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.UPODetailConfirmServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>UPOPromiseApplyChange</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.UPOPromiseApplyChangeServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>OpSuppApplyChange</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.OpSuppApplyChangeServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>ApproveSuppChange</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.ApproveSuppChangeServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>RejectSuppChange</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.RejectSuppChangeServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>SuppBOM</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.SuppBOMServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>SuppFulfillment</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.SuppFulfillmentServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>PullInHis</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.PullInHisServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>PullInAndConsumption</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.PullInAndConsumptionServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>CustLogin</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.CustLoginServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>DeliveryRecords</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.DeliveryRecordsServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>OpenPaymentList</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.OpenPaymentListServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>OpenPaymentListToExcel</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.OpenPaymentListToExcelServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>StockingComponents</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.StockingComponentsServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>ReadyDate</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.SOReadyDateServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnSuppLogin</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnSuppLoginServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnUnfinishedPurchaseOrders</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnUnfinishedPurchaseOrdersServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnUnfinishedPurchaseOrdersToExcel</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnUnfinishedPurchaseOrdersToExcelServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnSuppConfirmUPO</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnSuppConfirmUPOServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnUPODetailQry</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnUPODetailQryServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnUPODetailConfirm</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnUPODetailConfirmServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>EnPullInHis</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.EnPullInHisServlet</servlet-class>
+	</servlet>
+	
+	<servlet>
+		<servlet-name>Test</servlet-name>
+		<servlet-class>com.cmec.ordersys.servlet.TestServlet</servlet-class>
+	</servlet>
+	
+	<!-- servlet mapping -->
+	<servlet-mapping>
+		<servlet-name>SuppLogin</servlet-name>
+		<url-pattern>/SuppLogin</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>UnfinishedPurchaseOrders</servlet-name>
+		<url-pattern>/UnfinishedPurchaseOrders</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>UnfinishedPurchaseOrdersToExcel</servlet-name>
+		<url-pattern>/UnfinishedPurchaseOrdersToExcel</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>SuppConfirmUPO</servlet-name>
+		<url-pattern>/SuppConfirmUPO</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>UPODetailQry</servlet-name>
+		<url-pattern>/UPODetailQry</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>UPODetailConfirm</servlet-name>
+		<url-pattern>/UPODetailConfirm</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>UPOPromiseApplyChange</servlet-name>
+		<url-pattern>/UPOPromiseApplyChange</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>OpSuppApplyChange</servlet-name>
+		<url-pattern>/OpSuppApplyChange</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>ApproveSuppChange</servlet-name>
+		<url-pattern>/ApproveSuppChange</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>RejectSuppChange</servlet-name>
+		<url-pattern>/RejectSuppChange</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>SuppBOM</servlet-name>
+		<url-pattern>/SuppBOM</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>SuppFulfillment</servlet-name>
+		<url-pattern>/SuppFulfillment</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>PullInHis</servlet-name>
+		<url-pattern>/PullInHis</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>PullInAndConsumption</servlet-name>
+		<url-pattern>/PullInAndConsumption</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>CustLogin</servlet-name>
+		<url-pattern>/CustLogin</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>DeliveryRecords</servlet-name>
+		<url-pattern>/DeliveryRecords</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>OpenPaymentList</servlet-name>
+		<url-pattern>/OpenPaymentList</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>OpenPaymentListToExcel</servlet-name>
+		<url-pattern>/OpenPaymentListToExcel</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>StockingComponents</servlet-name>
+		<url-pattern>/StockingComponents</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>ReadyDate</servlet-name>
+		<url-pattern>/ReadyDate</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnSuppLogin</servlet-name>
+		<url-pattern>/EnSuppLogin</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnUnfinishedPurchaseOrders</servlet-name>
+		<url-pattern>/EnUnfinishedPurchaseOrders</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnUnfinishedPurchaseOrdersToExcel</servlet-name>
+		<url-pattern>/EnUnfinishedPurchaseOrdersToExcel</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnSuppConfirmUPO</servlet-name>
+		<url-pattern>/EnSuppConfirmUPO</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnUPODetailQry</servlet-name>
+		<url-pattern>/EnUPODetailQry</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnUPODetailConfirm</servlet-name>
+		<url-pattern>/EnUPODetailConfirm</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>EnPullInHis</servlet-name>
+		<url-pattern>/EnPullInHis</url-pattern>
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>Test</servlet-name>
+		<url-pattern>/Test</url-pattern>
+	</servlet-mapping>
+	
+	<!-- resource ref -->
+	<resource-ref>
+		<description>resource ref...</description>
+		<res-ref-name>jdbc/ordersys</res-ref-name>
+		<res-type>javax.sql.DataSource</res-type>
+		<res-auth>Container</res-auth>
+	</resource-ref>
+</web-app>

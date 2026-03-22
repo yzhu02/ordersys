@@ -1,0 +1,171 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>供应商申请修改承诺完成日期</title>
+</head>
+
+<body>
+
+<!--
+<script language=javascript>
+function approve_button_onclick() {
+	document.getElementById("applyChangeForm").action="${REQUEST_CONTEXT_URL}/ApproveSuppChange";
+	return true;
+}
+
+function reject_button_onclick() {
+	document.getElementById("applyChangeForm").action="${REQUEST_CONTEXT_URL}/RejectSuppChange";
+	return true;
+}
+</script>
+-->
+
+<table border="0" width="100%" id="table1" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+		<div align="center">
+			<table border="0" width="778" id="table3" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>　</td>
+				</tr>
+				<tr>
+					<td>供应商<b>:${SUPPLIER_NAME}</b>请求修改承诺完成日期：<hr></td>
+				</tr>
+			</table>
+		</div>
+		</td>
+	</tr>
+	<tr>
+		<td>
+
+<!--<form name="applyChangeForm" method="POST" action="${FORM_ACTION}" id="applyChangeForm">-->
+<!--
+<form name="applyChangeForm" method="POST" action="${REQUEST_CONTEXT_URL}/ApproveSuppChange" id="applyChangeForm">
+	<input type=hidden name="UID" value="${UID}">
+	<input type=hidden name="USER_NAME" value="${USER_NAME}">
+	<input type=hidden name="SUPPLIER_NO" value="${SUPPLIER_NO}">
+	<input type=hidden name="PURCHASE_ORDER_NO" value="${PURCHASE_ORDER_NO}">
+	<input type=hidden name="DETAIL_ID" value="${DETAIL_ID}">
+	<input type=hidden name="SUPP_PROMISE_DATE" value="${SUPP_PROMISE_DATE}">
+	<input type=hidden name="SUPP_CHANGE_REMARK" value="${SUPP_CHANGE_REMARK}">
+	
+	<input type=hidden name="ORDER_DATE" value="${ORDER_DATE}">
+	<input type=hidden name="PRODUCT_NO" value="${PRODUCT_NO}">
+	<input type=hidden name="VERSION_NO" value="${VERSION_NO}">
+	<input type=hidden name="RESIDUAL_QUANTITY" value="${RESIDUAL_QUANTITY}">
+	<input type=hidden name="DELIVERY_DATE" value="${DELIVERY_DATE}">
+-->
+
+<TABLE cellSpacing=4 cellPadding=0 width=778 border=0 align=center id="table2">
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">定单日期&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%">${ORDER_DATE}</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">采购单号&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%">${PURCHASE_ORDER_NO}</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">零件号&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%">${PRODUCT_NO}</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">版本号&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%">${VERSION_NO}</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">数量&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%">${RESIDUAL_QUANTITY}</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">要求交期&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%">${DELIVERY_DATE}</td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">　</td>
+		<td bgcolor="#FFFFCC" width="75%"></td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">
+		<font face="幼圆" color="#000080" size="3">确认完成日期</font><font face="幼圆" color="#FF0000" size="3"><b>&nbsp;</b></font></td>
+		<td bgcolor="#FFFFCC" width="75%"><b><font color="#FF0000">${SUPP_PROMISE_DATE}</font></b></td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right"><font face="幼圆" color="#000080" size="3">说明&nbsp;</font></td>
+		<td bgcolor="#FFFFCC" width="75%"><b><font color="#FF00FF">${SUPP_CHANGE_REMARK}</font></b></td>
+	</tr>
+	
+	<tr>
+		<td bgcolor="#FFFFCC" width="25%" align="right">　</td>
+		<td bgcolor="#FFFFCC" width="75%">　</td>
+	</tr>
+	
+	<tr>
+		<td width="100%" align="right" colspan="2"><hr></td>
+	</tr>
+<!--	
+	<tr>
+		<td width="25%" align="right">你的定单管理系统密码：</td>
+		<td width="75%"><input type=password name="accountPassword"></td>
+	</tr>
+	
+	<tr>
+		<td width="25%" align="right">你的Exmek邮箱密码：</td>
+		<td width="75%"><input type=password name="mailPassword"></td>
+	</tr>
+-->
+
+<!--	
+	<tr>
+		<td align="left" colspan="2">
+			<input type="submit" value="同 意" name="approve_button" onclick="return approve_button_onclick()">&nbsp;(系统执行此修改，并回复邮件给供应商告知同意，以及发送提示邮件给相关销售定单业务员。)
+		</td>
+	</tr>
+
+	<tr>
+		<td align="left" colspan="2">
+			<input type="submit" value="不同意" name="reject_button" onclick="return reject_button_onclick()">(系统不执行此修改。并回复邮件给供应商告知不同意。)
+		</td>
+	</tr>
+-->
+
+<!--
+	<tr>
+		<td align="left" colspan="2">
+			<font color="#008000"><b><font size="4">
+			<a href="${REQUEST_CONTEXT_URL}/ApproveSuppChange">同意</a></font>&nbsp;&nbsp;
+			</b></font>(系统执行此修改，并回复邮件给供应商告知同意，以及发送提示邮件给相关销售定单业务员。)
+		</td>
+	</tr>
+
+	<tr>
+		<td align="left" colspan="2">
+			<b><font color="#800000"><font size="4">
+			<a href="${REQUEST_CONTEXT_URL}/RejectSuppChange">
+			<font color="#800080">不同意</font></a></font>
+			</font></b>(系统不执行此修改。并回复邮件给供应商告知不同意。)
+		</td>
+	</tr>
+-->
+
+	<tr>
+		<td align="left" colspan="2"><a href="${REQUEST_CONTEXT_URL}/OpSuppApplyChange?uid=${UID}">点击此处执行操作(同意/不同意)</a></td>
+	</tr>
+
+</table>
+<!--</form>-->
+
+		</td>
+	</tr>
+</table>
+
+</body>
+
+</html>

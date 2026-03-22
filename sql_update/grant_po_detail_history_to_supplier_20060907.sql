@@ -1,0 +1,1 @@
+GRANT SELECT ON po_detail_intersupp_history TO supplier
